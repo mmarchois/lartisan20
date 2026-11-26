@@ -100,5 +100,30 @@
                 speedButton.textContent = `${String(SPEEDS[index]).replace('.', ',')}×`;
             });
         }
+
+        // Lecteur complet de l'article : une fois passé sous la navigation, il s'ancre en bas de l'écran
+        // pour rester visible pendant la lecture. Son emplacement garde sa hauteur pour éviter tout saut.
+        const ui = root.querySelector('.audio-player__ui');
+        if (ui && 'IntersectionObserver' in window) {
+            const nav = document.querySelector('nav');
+            const navHeight = nav ? nav.offsetHeight : 0;
+            const setDocked = (docked) => {
+                if (docked === root.classList.contains('is-docked')) return;
+                if (docked) {
+                    root.style.height = `${root.offsetHeight}px`;
+                    root.classList.add('is-docked');
+                    document.body.classList.add('has-docked-player');
+                    document.body.style.setProperty('--docked-player-h', `${ui.offsetHeight}px`);
+                } else {
+                    root.classList.remove('is-docked');
+                    root.style.height = '';
+                    document.body.classList.remove('has-docked-player');
+                }
+            };
+            new IntersectionObserver(([entry]) => {
+                const above = entry.boundingClientRect.top < (entry.rootBounds ? entry.rootBounds.top : navHeight);
+                setDocked(!entry.isIntersecting && above);
+            }, { rootMargin: `-${navHeight}px 0px 0px 0px` }).observe(root);
+        }
     });
 })();

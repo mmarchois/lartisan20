@@ -6599,6 +6599,110 @@ a.service-card:hover {
     border-bottom: none;
 }
 
+/* Blog : filtre et pagination pilotés par l'URL (?theme=…&page=…) */
+a.blog-filter__chip {
+    text-decoration: none;
+}
+
+/* Le haut de liste ne passe pas sous la barre de navigation quand on change de page */
+.blog-filter {
+    scroll-margin-top: 6rem;
+}
+
+/* Barre d'outils : thèmes à gauche, compteur à droite, filet en dessous */
+.blog-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.blog-toolbar .blog-filter {
+    margin: 0;
+}
+
+.blog-status {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.blog-status[hidden] {
+    display: none;
+}
+
+/* La liste suit directement le filet de la barre d'outils */
+.blog-toolbar + .blog-articles {
+    margin-top: 0;
+}
+
+.blog-article[hidden] {
+    display: none;
+}
+
+/* Avant que le script ait lu l'URL, seule la première page est affichée : pas de saut de mise en page */
+.blog-js .blog-articles:not(.is-ready) > .blog-article--beyond {
+    display: none;
+}
+
+.blog-articles:focus {
+    outline: none;
+}
+
+.blog-pager {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 3rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+.blog-pager[hidden] {
+    display: none;
+}
+
+.blog-pager__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    height: 2.75rem;
+    padding: 0 1rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    transition: all 0.25s ease;
+}
+
+.blog-pager__link:hover {
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.blog-pager__link.is-current {
+    background: var(--text-primary);
+    border-color: var(--text-primary);
+    color: #fff;
+}
+
+.blog-pager__gap {
+    color: var(--text-muted);
+    padding: 0 0.25rem;
+}
+
 /* Blog Post */
 .blog-post {
     background: var(--bg-white);
@@ -9333,6 +9437,56 @@ body:has(.page .page-hero--dark) nav .nav-lumo {
     .audio-player__note-long,
     .audio-player__note-sep { display: none; }
     .audio-player__note-short { display: inline; }
+}
+
+/* Lecteur ancré : une fois sorti du bandeau au scroll, il reste en bas de l'écran (piloté par audio-player.js) */
+.audio-player:not(.audio-player--compact) { display: flow-root; }
+.audio-player.is-docked .audio-player__ui {
+    position: fixed;
+    left: 50%;
+    bottom: 1rem;
+    z-index: 900;
+    width: min(70ch, calc(100% - 2rem));
+    margin: 0;
+    transform: translateX(-50%);
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    grid-template-areas:
+        "toggle head foot"
+        "toggle seek seek";
+    column-gap: 1rem;
+    row-gap: 0.35rem;
+    padding: 0.7rem 1rem;
+    border-radius: 14px;
+    background: var(--hr-bg-dark);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+    animation: audio-player-dock 0.25s ease-out;
+}
+.audio-player.is-docked .audio-player__toggle { width: 44px; height: 44px; font-size: 1.3rem; }
+.audio-player.is-docked .audio-player__head { font-size: 0.68rem; letter-spacing: 0.08em; }
+.audio-player.is-docked .audio-player__eyebrow > span { overflow: hidden; text-overflow: ellipsis; }
+.audio-player.is-docked .audio-player__seek { margin: 0.15rem 0; }
+.audio-player.is-docked .audio-player__note { display: none; }
+.audio-player.is-docked .audio-player__speed { padding: 0.2rem 0.6rem; }
+@keyframes audio-player-dock {
+    from { opacity: 0; transform: translate(-50%, 12px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .audio-player.is-docked .audio-player__ui { animation: none; }
+}
+/* Le pied de page s'allonge pour pouvoir se dérouler au-dessus du lecteur, et le bouton « retour en haut » passe au-dessus */
+body.has-docked-player .footer-redesign::after { content: ""; display: block; height: calc(var(--docked-player-h, 72px) + 1rem); }
+body.has-docked-player .back-to-top { bottom: calc(var(--docked-player-h, 72px) + 2rem); }
+@media (max-width: 640px) {
+    .audio-player.is-docked .audio-player__ui {
+        bottom: 0.5rem;
+        width: calc(100% - 1rem);
+        column-gap: 0.75rem;
+        padding: 0.6rem 0.8rem;
+    }
+    .audio-player.is-docked .audio-player__toggle { width: 40px; height: 40px; font-size: 1.2rem; }
+    .audio-player.is-docked .audio-player__head { font-size: 0.62rem; }
+    body.has-docked-player .back-to-top { bottom: calc(var(--docked-player-h, 64px) + 1.25rem); }
 }
 
 /* Version compacte : pastille dans la liste du blog, sur la ligne « Lire l'article » */
