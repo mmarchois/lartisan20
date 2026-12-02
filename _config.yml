@@ -13,6 +13,11 @@ linkedin: https://www.linkedin.com/company/l-artisan-2-0
 instagram: https://www.instagram.com/lartisan2.0
 facebook: https://www.facebook.com/lartisan20
 
+# Formulaire de contact : adresse du Worker Cloudflare qui reçoit les demandes (dossier workers/contact-form),
+# de la forme https://lartisan20-contact.<compte>.workers.dev. Tant que la valeur est vide, le formulaire
+# n'est pas affiché et la page Contact garde son bouton mail.
+contact_form_endpoint: ""
+
 # Podcast (version audio des articles). Laisser vide tant que la plateforme n'a pas publié l'émission.
 podcast_spotify: "https://open.spotify.com/show/0Vx8YtAC9dNFQezglA6Yer"
 podcast_apple: ""
@@ -57,6 +62,7 @@ exclude:
   - Gemfile.lock
   - node_modules
   - scripts
+  - workers
   - audio
   - vendor
   - .sass-cache

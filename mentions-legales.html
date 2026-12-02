@@ -14,7 +14,7 @@ crumb: "Mentions légales"
     <section class="page-hero page-hero--dark">
         <div class="page-hero__inner">
             {% include breadcrumb.html %}
-            <p class="page-hero__eyebrow">Légal · Mise à jour novembre 2026</p>
+            <p class="page-hero__eyebrow">Légal · Mise à jour {% if site.contact_form_endpoint and site.contact_form_endpoint != "" %}décembre{% else %}novembre{% endif %} 2026</p>
             <h1 class="page-hero__title">Mentions <em>légales</em>.</h1>
             <hr class="page-hero__rule" aria-hidden="true">
             <p class="page-hero__lead">
@@ -100,6 +100,12 @@ crumb: "Mentions légales"
 
                 <h4>7.5 Non-communication</h4>
                 <p>L'artisan 2.0 s'interdit de traiter, héberger ou transférer les informations collectées vers un pays situé en dehors de l'Union européenne sans en informer préalablement le client.</p>
+                {% if site.contact_form_endpoint and site.contact_form_endpoint != "" %}
+
+                <h4>7.6 Formulaire de contact</h4>
+                <p>Le formulaire de la page Contact recueille votre nom, votre adresse e-mail, votre numéro de téléphone si vous l'indiquez, votre ville ou votre code postal et votre message. Ces informations servent uniquement à répondre à votre demande.</p>
+                <p>La demande est transmise par e-mail à L'artisan 2.0 par l'intermédiaire de deux prestataires techniques établis aux États-Unis : Cloudflare, Inc., qui achemine la demande sans la conserver, et Resend, Inc., qui envoie l'e-mail. Elle arrive ensuite dans la messagerie de L'artisan 2.0, où elle est conservée dans les conditions du point 7.4.</p>
+                {% endif %}
 
                 <h3>8. Cookies et mesure d'audience</h3>
                 <p>Ce site utilise <strong>Google Analytics</strong>, un service d'analyse édité par Google LLC. Google Analytics utilise des cookies pour collecter des informations anonymes sur votre navigation.</p>

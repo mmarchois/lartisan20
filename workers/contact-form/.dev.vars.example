@@ -1,0 +1,3 @@
+# Variables pour npx wrangler dev (copier ce fichier en .dev.vars, qui n'est pas versionné).
+RESEND_API_KEY="re_xxxxxxxxx"
+ALLOWED_ORIGINS="http://localhost:4000,http://127.0.0.1:4000"

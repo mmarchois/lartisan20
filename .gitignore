@@ -24,6 +24,11 @@ vendor/
 # Logs
 *.log
 
+# Worker Cloudflare du formulaire de contact : cache Wrangler et variables locales (clé d'API)
+.wrangler/
+.dev.vars
+node_modules/
+
 # Audio : fichiers générés localement puis envoyés sur Cloudflare R2, et cache de synthèse
 audio/
 .audio-cache/

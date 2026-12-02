@@ -1,0 +1,37 @@
+# Worker du formulaire de contact (https://www.lartisan20.fr/contact/).
+#
+# Mise en ligne, depuis ce dossier :
+#   npx wrangler login
+#   npx wrangler deploy
+#   npx wrangler secret put RESEND_API_KEY     (clé d'API créée sur resend.com)
+#
+# L'adresse affichée à la fin du déploiement (https://lartisan20-contact.<compte>.workers.dev)
+# est à reporter dans _config.yml, clé contact_form_endpoint.
+#
+# Essai en local : copier .dev.vars.example en .dev.vars, puis npx wrangler dev.
+
+name = "lartisan20-contact"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[vars]
+MAIL_TO = "contact@lartisan20.fr"
+# Le domaine de cette adresse doit être vérifié dans Resend. La boîte n'a pas besoin d'exister :
+# la réponse part vers le visiteur (en-tête Reply-To).
+MAIL_FROM = "Formulaire du site <formulaire@lartisan20.fr>"
+# Sites autorisés à appeler le Worker, séparés par des virgules.
+ALLOWED_ORIGINS = "https://www.lartisan20.fr,https://lartisan20.fr"
+
+# Journal des erreurs consultable dans le tableau de bord Cloudflare (Workers > Logs).
+[observability]
+enabled = true
+
+# Cinq envois par minute et par adresse IP au maximum (demande Wrangler 4.36 ou plus récent).
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 5
+  period = 60

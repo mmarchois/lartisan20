@@ -77,7 +77,7 @@ Pages par commune, Val-de-Marne (94) :
 - [À propos]({{ site.url }}/a-propos/): parcours de Mathieu Marchois, formation, engagement éco-responsable.
 - [Réalisations]({{ site.url }}/realisations/): chantiers récents racontés avec photos (éclairage connecté Shelly à Aix-les-Bains, ventilateur de plafond CREATE à Saint-Ouen-sur-Seine, atelier de poterie avec four dans l'Orne, luminaires extérieurs sur installation 1950 à Bernay, ventilateurs de plafond à Aubervilliers, motorisation de volet roulant à Paris, rénovation complète d'une maison de 3 étages à Paris).
 - [Galerie photos]({{ site.url }}/galerie/): photos de chantiers par catégorie (tableaux, éclairage, équipements, appareillage, coulisses).
-- [Contact]({{ site.url }}/contact/): mail, téléphone, WhatsApp, zones d'intervention.
+- [Contact]({{ site.url }}/contact/): {% if site.contact_form_endpoint and site.contact_form_endpoint != "" %}formulaire, {% endif %}mail, téléphone, WhatsApp, zones d'intervention.
 - [Blog]({{ site.url }}/blog/): journal de la reconversion et retours de chantier, flux RSS {{ site.url }}/feed.xml.
 
 ## Articles du blog

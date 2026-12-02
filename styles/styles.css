@@ -8394,7 +8394,7 @@ a.blog-filter__chip {
 .home-eco__photo img {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     display: block;
 }
@@ -10443,6 +10443,9 @@ a.page-list__link:focus-visible .page-list__arrow { transform: translateX(5px); 
     .page-section .reveal[style*="grid-template-columns:repeat(3,1fr)"] {
         grid-template-columns: 1fr !important;
     }
+    .page-section .reveal[style*="grid-template-columns:repeat(2,1fr)"] {
+        grid-template-columns: 1fr !important;
+    }
     .page-section .reveal[style*="grid-template-columns:5fr 6fr"] {
         grid-template-columns: 1fr !important;
     }
@@ -10612,4 +10615,196 @@ body:has(.page .page-hero--dark) nav .nav-links a[aria-current="page"] {
 
 @media (max-width: 640px) {
     .galerie-grid { columns: 1; }
+}
+
+/* ===========================================================
+   FORMULAIRE DE CONTACT (page /contact/)
+   Aligné sur la colonne des titres de section (200px + 4rem).
+   =========================================================== */
+
+.contact-form,
+.contact-form__success,
+.page-section__inner > noscript .contact-form__note {
+    max-width: 760px;
+    margin-left: calc(200px + 4rem);
+}
+
+/* Le menu est fixe en haut de page : on garde de la marge quand le navigateur fait défiler
+   jusqu'au formulaire, jusqu'à un champ en erreur ou jusqu'au message de confirmation. */
+#formulaire {
+    scroll-margin-top: 3.5rem;
+}
+
+.contact-form__control,
+.contact-form__success {
+    scroll-margin-top: 8.5rem;
+}
+
+.contact-form__row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.5rem;
+}
+
+.contact-form__field {
+    margin-bottom: 1.6rem;
+}
+
+.contact-form__label {
+    display: block;
+    font-family: var(--hr-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--hr-text-on-light-muted);
+    margin-bottom: 0.6rem;
+}
+
+.contact-form__optional {
+    letter-spacing: 0.06em;
+    text-transform: none;
+}
+
+.contact-form__hint {
+    margin: -0.15rem 0 0.7rem;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--hr-text-on-light-muted);
+}
+
+.contact-form__control {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0.9rem 1rem;
+    font-family: var(--hr-body);
+    font-size: 1rem;
+    line-height: 1.4;
+    color: var(--hr-text-on-light);
+    background-color: #ffffff;
+    border: 1px solid #8f8c85;
+    border-radius: 0;
+    -webkit-appearance: none;
+    appearance: none;
+    transition: border-color 0.2s ease;
+}
+
+.contact-form__control:hover {
+    border-color: var(--hr-text-on-light);
+}
+
+.contact-form__control:focus-visible {
+    border-color: var(--hr-text-on-light);
+    outline: 2px solid var(--hr-accent);
+    outline-offset: 2px;
+}
+
+.contact-form__control--select {
+    padding-right: 2.75rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none' stroke='%230f0f10' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    cursor: pointer;
+}
+
+.contact-form__control--select:invalid {
+    color: var(--hr-text-on-light-muted);
+}
+
+.contact-form__control--textarea {
+    min-height: 9.5rem;
+    resize: vertical;
+}
+
+.contact-form__control[aria-invalid="true"] {
+    border-color: #b3261e;
+}
+
+.contact-form__error {
+    margin: 0.45rem 0 0;
+    font-size: 0.88rem;
+    line-height: 1.4;
+    color: #b3261e;
+}
+
+/* Champ piège pour les robots : hors écran, jamais visible ni atteint au clavier. */
+.contact-form__trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.contact-form__note {
+    margin: 0 0 1.75rem;
+    max-width: 60ch;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--hr-text-on-light-muted);
+}
+
+.contact-form__note a,
+.contact-form__failure a,
+.contact-form__success a {
+    color: var(--hr-text-on-light);
+    text-decoration: none;
+    border-bottom: 1px solid var(--hr-accent);
+    transition: color 0.2s;
+}
+
+.contact-form__note a:hover,
+.contact-form__failure a:hover,
+.contact-form__success a:hover {
+    color: var(--hr-accent);
+}
+
+.contact-form[aria-busy="true"] .page-btn {
+    opacity: 0.6;
+    cursor: progress;
+}
+
+.contact-form__failure {
+    margin: 1.5rem 0 0;
+    padding: 0.95rem 1.15rem;
+    background: #ffffff;
+    border-left: 2px solid #b3261e;
+    font-size: 0.98rem;
+    line-height: 1.55;
+}
+
+.contact-form__success {
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--hr-accent);
+    outline: none;
+}
+
+.contact-form__success-title {
+    font-family: var(--hr-display);
+    font-weight: 700;
+    font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0 0 0.9rem;
+}
+
+.contact-form__success p {
+    margin: 0 0 0.8rem;
+    max-width: 60ch;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+    .contact-form,
+    .contact-form__success,
+    .page-section__inner > noscript .contact-form__note {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .contact-form__row {
+        grid-template-columns: 1fr;
+    }
 }
