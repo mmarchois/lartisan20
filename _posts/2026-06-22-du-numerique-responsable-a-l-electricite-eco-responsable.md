@@ -1,6 +1,6 @@
 ---
 layout: blog
-last_modified_at: 2026-06-26
+last_modified_at: 2026-12-05
 title: "Du numérique responsable à l'électricité éco-responsable : je ne change pas de valeurs, je change d'outils"
 description: "Je fais du numérique responsable (sobriété, éco-conception, durabilité) et je me reconvertis dans l'électricité. Pourquoi l'électricité éco-responsable que je pratique aujourd'hui (vélo cargo, dimensionnement juste, alternatives à la clim) prolonge exactement ce métier."
 keywords: "électricien éco-responsable, numérique responsable, Fairness coopérative, sobriété énergétique, électricien vélo cargo, éco-conception, durabilité, dimensionnement juste, reconversion électricien, alternative climatisation, artisan 2.0"
@@ -48,6 +48,8 @@ Et l'éco-conception devient une question simple que je me pose sur chaque chant
 ## Le vélo cargo, pas le fourgon
 
 C'est la partie la plus visible de cet engagement. C'est aussi celle qui surprend le plus. En Île-de-France, je rejoins mes chantiers à vélo cargo. Tout l'outillage voyage dans la caisse. J'arrive sur place sans avoir brûlé une goutte de carburant.
+
+{% include photo.html src="/images/velo_cargo.webp" alt="Mon vélo cargo aux couleurs de L'artisan 2.0, garé devant une haie" caption="Mon vélo cargo, aux couleurs de L'artisan 2.0." %}
 
 Ce n'est pas un gadget pour faire joli sur une carte de visite. C'est la cohérence de base. Difficile de parler de sobriété énergétique à un client tout en garant un utilitaire diesel au ralenti devant chez lui. En ville, le vélo cargo a même un avantage très terre à terre : je passe là où les fourgons restent coincés. J'arrive à l'heure même aux heures de pointe.
 

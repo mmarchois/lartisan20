@@ -8394,7 +8394,7 @@ a.blog-filter__chip {
 .home-eco__photo img {
     width: 100%;
     height: auto;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     display: block;
 }
@@ -10441,6 +10441,9 @@ a.page-list__link:focus-visible .page-list__arrow { transform: translateX(5px); 
         grid-template-columns: 1fr !important;
     }
     .page-section .reveal[style*="grid-template-columns:repeat(3,1fr)"] {
+        grid-template-columns: 1fr !important;
+    }
+    .page-section .reveal[style*="grid-template-columns:repeat(2,1fr)"] {
         grid-template-columns: 1fr !important;
     }
     .page-section .reveal[style*="grid-template-columns:5fr 6fr"] {
