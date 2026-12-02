@@ -4,7 +4,7 @@ title: Électricien Paris & petite couronne (75, 92, 93, 94) | Installation, Ré
 description: "Électricien à Paris et en petite couronne : installation, rénovation, mise aux normes, dépannage, domotique. Basé à Saint-Ouen (93), j'interviens à vélo cargo sur Paris et la petite couronne (92, 93, 94)."
 keywords: L'artisan 2.0, Artisan 2.0, lartisan20, électricien Paris, électricien Île-de-France, électricien 92, électricien 93, électricien 94, électricien Hauts-de-Seine, électricien Seine-Saint-Denis, électricien Val-de-Marne, électricien Saint-Ouen, électricien Boulogne-Billancourt, électricien Montreuil, électricien Créteil, installation électrique, rénovation électrique, mise aux normes NF C 15-100, dépannage électrique, domotique, VMC, chauffage électrique, électricien vélo cargo Paris, électricien éco-responsable Paris
 hide_contact: true
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-13
 ---
 
 <div class="home">
@@ -49,11 +49,14 @@ last_modified_at: 2026-11-24
         </div>
 
         <div class="home-hero__inner">
-            <p class="home-hero__eyebrow"><span class="home-hero__eyebrow-prefix">L'artisan 2.0 · </span>Entreprise d'Électricité Générale <span class="home-hero__eyebrow-sep"> - </span>Paris &amp; petite couronne</p>
-
-            <h1 id="hero-title" class="home-hero__title">
-                Le savoir-faire de l'<span class="em">artisan</span>,<br>
-                l'exigence de l'<span class="em">ingénieur</span>.
+            <!-- Le h1 réunit la ligne « métier + zone » (lue par les moteurs de recherche) et le slogan.
+                 L'affichage ne change pas : chaque partie garde son style. -->
+            <h1 id="hero-title" class="home-hero__heading">
+                <span class="home-hero__eyebrow"><span class="home-hero__eyebrow-prefix">L'artisan 2.0 · </span>Entreprise d'Électricité Générale <span class="home-hero__eyebrow-sep"> - </span>Paris &amp; petite couronne</span>
+                <span class="home-hero__title">
+                    Le savoir-faire de l'<span class="em">artisan</span>,<br>
+                    l'exigence de l'<span class="em">ingénieur</span>.
+                </span>
             </h1>
 
             <!-- Filet doré + « Par exemple » : un savoir-faire défile à la suite du filet (liste dans data-exemples,
@@ -115,7 +118,7 @@ last_modified_at: 2026-11-24
 
             <div class="home-about reveal">
                 <div class="home-about__media">
-                    <img src="{{ site.baseurl }}/images/profil.webp" alt="Mathieu, L'artisan 2.0, en train de câbler un coffret électrique extérieur" width="640" height="800" loading="lazy">
+                    <img src="{{ site.baseurl }}/images/profil_chantier.webp" alt="Mathieu, L'artisan 2.0, accroupi dans des combles en rénovation, les mains dans un faisceau de gaines électriques" width="480" height="600" loading="lazy">
                     <div class="home-about__card" aria-hidden="true">
                         <strong>Mathieu Marchois</strong>
                         <span>Saint-Ouen (93) · Paris et petite couronne</span>
@@ -322,10 +325,10 @@ last_modified_at: 2026-11-24
 
             <div class="home-eco reveal">
                 <div class="home-eco__intro">
-                    {% assign velo_photo = site.static_files | where: "path", "/images/velo-cargo.webp" | first %}
+                    {% assign velo_photo = site.static_files | where: "path", "/images/velo_cargo.webp" | first %}
                     {% if velo_photo %}
                     <figure class="home-eco__photo">
-                        <img src="{{ site.baseurl }}/images/velo-cargo.webp" alt="Le vélo cargo avec lequel je rejoins mes chantiers à Paris et en petite couronne" width="800" height="600" loading="lazy">
+                        <img src="{{ site.baseurl }}/images/velo_cargo.webp" srcset="{{ site.baseurl }}/images/velo_cargo-640.webp 640w, {{ site.baseurl }}/images/velo_cargo-1080.webp 1080w, {{ site.baseurl }}/images/velo_cargo.webp 1600w" sizes="(max-width: 900px) 88vw, (max-width: 1450px) 34vw, 500px" alt="Mon vélo cargo aux couleurs de L'artisan 2.0, avec lequel je rejoins mes chantiers à Paris et en petite couronne" width="1600" height="900" loading="lazy" decoding="async">
                     </figure>
                     {% endif %}
                     <p class="home-eco__statement">Ce n'est pas un argument que je sors pour rassurer, c'est ma façon de travailler : me déplacer proprement, dimensionner au plus juste, choisir du matériel qui dure. <strong>Sans jamais promettre du vert que je ne tiens pas.</strong></p>
@@ -367,56 +370,56 @@ last_modified_at: 2026-11-24
             <div class="home-gallery reveal">
                 <a href="{{ site.baseurl }}/realisations/#appliques-tete-de-lit-encastrees" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/blog/applique_haut_gamme/applique_finale.webp" alt="Tête de lit avec deux appliques encastrées et leurs interrupteurs, sans fil apparent" loading="lazy">
+                        {% include vignette-home.html photo="/images/blog/applique_haut_gamme/applique_finale" alt="Tête de lit avec deux appliques encastrées et leurs interrupteurs, sans fil apparent" %}
                     </div>
                     <div class="home-gallery__caption">Chambre · Appliques encastrées</div>
                     <h3 class="home-gallery__title">Deux appliques de tête de lit dans du béton armé, zéro fil apparent</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#maison-du-lot-deuxieme-etage" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/blog/vignes/ete_26/boite_terminee.webp" alt="Boîte de dérivation terminée et repérée au deuxième étage de la maison du Lot" loading="lazy">
+                        {% include vignette-home.html photo="/images/blog/vignes/ete_26/boite_terminee" alt="Boîte de dérivation terminée et repérée au deuxième étage de la maison du Lot" %}
                     </div>
                     <div class="home-gallery__caption">Lot · Rénovation complète</div>
                     <h3 class="home-gallery__title">L'électricité d'un étage entier, de la gaine au dernier interrupteur</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#eclairage-connecte-aix-les-bains" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/prestations/eclairage_aix/luminaire_allume.webp" alt="Allée éclairée à la tombée du jour par les luminaires connectés installés à Aix-les-Bains" loading="lazy">
+                        {% include vignette-home.html photo="/images/prestations/eclairage_aix/luminaire_allume" largeurs="464" alt="Allée éclairée à la tombée du jour par les luminaires connectés installés à Aix-les-Bains" %}
                     </div>
                     <div class="home-gallery__caption">Aix-les-Bains · Éclairage connecté</div>
                     <h3 class="home-gallery__title">Éclairage d'allée pilotable au smartphone</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#ventilateur-create-saint-ouen" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/prestations/ventilateur2/ventilateur.jpeg" alt="Ventilateur de plafond CREATE taille L installé à Saint-Ouen-sur-Seine en pleine canicule" loading="lazy">
+                        {% include vignette-home.html photo="/images/prestations/ventilateur2/ventilateur" alt="Ventilateur de plafond CREATE taille L installé à Saint-Ouen-sur-Seine en pleine canicule" %}
                     </div>
                     <div class="home-gallery__caption">Saint-Ouen-sur-Seine · Confort été</div>
                     <h3 class="home-gallery__title">Ventilateur CREATE taille L, posé en pleine canicule</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#atelier-poterie-orne" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/poterie/atelier_final.webp" alt="Électrification complète d'un atelier de poterie dans l'Orne, avec four et tableau dédié" loading="lazy">
+                        {% include vignette-home.html photo="/images/poterie/atelier_final" alt="Électrification complète d'un atelier de poterie dans l'Orne, avec four et tableau dédié" %}
                     </div>
                     <div class="home-gallery__caption">Orne · Installation complète</div>
                     <h3 class="home-gallery__title">Atelier de poterie : installation complète avec four</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#luminaires-exterieurs-bernay" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/blog/bernay/luminaire_terrain_gris.webp" alt="Luminaires extérieurs remis en service à Seine et Marne sur installation des années 50" loading="lazy">
+                        {% include vignette-home.html photo="/images/blog/bernay/luminaire_terrain_gris" alt="Luminaires extérieurs remis en service à Seine et Marne sur installation des années 50" %}
                     </div>
                     <div class="home-gallery__caption">Seine et Marne · Remise en service</div>
                     <h3 class="home-gallery__title">5 luminaires extérieurs sur installation 1950</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#ventilateurs-plafond-aubervilliers" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/prestations/ventilateur/ventilateur2.webp" alt="Installation ventilateurs de plafond CREATE à Aubervilliers - lumière et ventilation" loading="lazy">
+                        {% include vignette-home.html photo="/images/prestations/ventilateur/ventilateur2" alt="Installation ventilateurs de plafond CREATE à Aubervilliers - lumière et ventilation" %}
                     </div>
                     <div class="home-gallery__caption">Aubervilliers · Confort été</div>
                     <h3 class="home-gallery__title">3 ventilateurs CREATE avec éclairage</h3>
                 </a>
                 <a href="{{ site.baseurl }}/realisations/#maison-3-etages-paris" class="home-gallery__item">
                     <div class="home-gallery__media">
-                        <img src="{{ site.baseurl }}/images/prestations/renovation/img1.webp" alt="Rénovation électrique maison 3 étages à Paris - tableau et circuits aux normes" loading="lazy" width="1134" height="2016">
+                        {% include vignette-home.html photo="/images/prestations/renovation/img1" alt="Rénovation électrique maison 3 étages à Paris - tableau et circuits aux normes" %}
                     </div>
                     <div class="home-gallery__caption">Paris · Rénovation complète</div>
                     <h3 class="home-gallery__title">Maison 3 étages : mise aux normes NF C 15-100</h3>

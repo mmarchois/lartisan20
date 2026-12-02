@@ -190,6 +190,21 @@
         });
     }
 
+    // Bouton d'appel flottant (téléphones) : affiché quand aucune des zones qui proposent déjà
+    // d'appeler ou d'écrire n'est à l'écran (haut de page, bloc contact, pied de page).
+    const callFloat = document.getElementById('call-float');
+    if (callFloat && 'IntersectionObserver' in window) {
+        const zones = document.querySelectorAll('.home-hero, .page-hero, .home-contact, .page-cta, footer');
+        const onScreen = new Set();
+        const zoneObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) onScreen.add(entry.target); else onScreen.delete(entry.target);
+            });
+            callFloat.classList.toggle('visible', onScreen.size === 0);
+        });
+        zones.forEach(zone => zoneObserver.observe(zone));
+    }
+
     // Lightbox : photos de la galerie (et cartes réalisations le cas échéant)
     const lightboxEl = document.getElementById('lightbox');
     if (lightboxEl) {

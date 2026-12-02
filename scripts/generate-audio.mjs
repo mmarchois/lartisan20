@@ -89,6 +89,12 @@ const SPELL_CLOSE = '';
 const SPELLED = ['CAP', 'VAT', 'VMC', 'DCL', 'IPN', 'IRL', 'IRVE', 'TPC', 'GTL', 'OSB', 'PWA', 'CPF', 'DTU', 'NF'];
 // Mots écrits en capitales qui se prononcent comme des mots.
 const AS_WORDS = { MAP: 'map', CREATE: 'Create', POLO: 'Polo', README: 'read me' };
+// Mots que la voix prononce mal : on les écrit comme ils se disent.
+const PRONOUNCED = [
+  // Le département du Lot : le « t » s'entend. « un lot de » (nom commun) n'est pas touché.
+  [/(?<=\b(?:[Dd]u|[Ll]e|[Aa]u) )Lot\b/g, 'Lotte'],
+  [/\bbanger(s?)\b/gi, 'bengeur$1'],
+];
 
 // Unités écrites après un nombre. L'ordre compte : les plus longues d'abord.
 const UNITS = [
@@ -152,6 +158,9 @@ function normalize(text) {
   t = t.replace(/ ?— ?/g, ', ');
   t = t.replace(/ ?& ?/g, ' et ');
   t = t.replace(/\(\s*\)/g, '');                            // parenthèses vidées de leur émoji
+
+  // Prononciations
+  for (const [pattern, spoken] of PRONOUNCED) t = t.replace(pattern, spoken);
 
   // Sigles
   for (const [word, spoken] of Object.entries(AS_WORDS)) {
@@ -337,18 +346,31 @@ async function synthesize(ssml) {
     const wait = lastRequest + DELAY_MS - Date.now();
     if (wait > 0) await sleep(wait);
     lastRequest = Date.now();
-    const response = await fetch(`https://${REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
-      method: 'POST',
-      headers: {
-        'Ocp-Apim-Subscription-Key': KEY,
-        'Content-Type': 'application/ssml+xml',
-        'X-Microsoft-OutputFormat': FORMAT,
-        'User-Agent': 'lartisan20-audio',
-      },
-      body: ssml,
-    });
+    let response;
+    let audio;
+    try {
+      response = await fetch(`https://${REGION}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+        method: 'POST',
+        headers: {
+          'Ocp-Apim-Subscription-Key': KEY,
+          'Content-Type': 'application/ssml+xml',
+          'X-Microsoft-OutputFormat': FORMAT,
+          'User-Agent': 'lartisan20-audio',
+        },
+        body: ssml,
+      });
+      if (response.ok) audio = Buffer.from(await response.arrayBuffer());
+    } catch (error) {
+      // Coupure réseau : « fetch failed », ou « terminated » quand la connexion tombe
+      // pendant le téléchargement de l'audio. On réessaie au lieu d'arrêter tout le lot.
+      if (attempt >= 5) {
+        throw new Error(`Connexion à Azure Speech interrompue après ${attempt} essais (${error.message}).`);
+      }
+      console.log(`    Connexion interrompue (${error.message}), nouvel essai dans ${10 * attempt} s`);
+      await sleep(10 * attempt * 1000);
+      continue;
+    }
     if (response.ok) {
-      const audio = Buffer.from(await response.arrayBuffer());
       const { frames, seconds, bytes } = extractFrames(audio);
       if (!frames.length || bytes < audio.length * 0.95) {
         throw new Error(`Réponse audio inattendue (${bytes} octets MP3 reconnus sur ${audio.length}).`);

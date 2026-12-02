@@ -1,0 +1,16 @@
+{%- comment -%}
+  Vignette de la grille « Sur le terrain » (page d'accueil), servie en plusieurs largeurs :
+  le navigateur choisit la plus légère qui convient à l'écran.
+  Les déclinaisons se créent avec : scripts/photos-home.sh vignette images/chemin/photo.webp
+  Paramètres : photo (chemin de la photo d'origine depuis la racine du site, sans son extension), alt,
+  largeurs (facultatif, « 480,800 » par défaut : à préciser quand le script annonce une autre largeur).
+  Pas de guillemets doubles dans alt.
+  L'attribut sizes suit la grille .home-gallery : une colonne jusqu'à 500 px, deux jusqu'à 1000 px, quatre au-delà.
+{%- endcomment -%}
+{%- assign vignette_largeurs = include.largeurs | default: "480,800" | split: "," -%}
+{%- capture vignette_srcset -%}
+    {%- for largeur in vignette_largeurs -%}
+        {{ site.baseurl }}{{ include.photo }}-vignette-{{ largeur }}.webp {{ largeur }}w{% unless forloop.last %}, {% endunless %}
+    {%- endfor -%}
+{%- endcapture -%}
+<img src="{{ site.baseurl }}{{ include.photo }}-vignette-{{ vignette_largeurs | last }}.webp" srcset="{{ vignette_srcset }}" sizes="(max-width: 500px) 88vw, (max-width: 1000px) 44vw, (max-width: 1450px) 21vw, 302px" width="480" height="640" alt="{{ include.alt }}" loading="lazy" decoding="async">
