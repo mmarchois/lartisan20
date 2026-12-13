@@ -57,18 +57,18 @@
   },
   "etincelle-8h30-court-circuit-renovation": {
     "src": "/blog/etincelle-8h30-court-circuit-renovation.mp3",
-    "duration": 322,
-    "bytes": 3860640,
+    "duration": 342,
+    "bytes": 4106592,
     "voice": "fr-FR-RemyMultilingualNeural",
-    "hash": "40ff46859b0166bb",
+    "hash": "ce0d3f8e2472ed9d",
     "image": "/blog/etincelle-8h30-court-circuit-renovation.jpg"
   },
   "installation-borne-recharge-personnelle-12kva-triphase": {
     "src": "/blog/installation-borne-recharge-personnelle-12kva-triphase.mp3",
-    "duration": 266,
-    "bytes": 3194784,
+    "duration": 287,
+    "bytes": 3441312,
     "voice": "fr-FR-RemyMultilingualNeural",
-    "hash": "29696e9b66238108",
+    "hash": "dafe9e41bfe6d462",
     "image": "/blog/installation-borne-recharge-personnelle-12kva-triphase.jpg"
   },
   "installation-ventilateur-plafond": {
@@ -177,18 +177,18 @@
   },
   "reconversion-electricien-terrain-apprentissage": {
     "src": "/blog/reconversion-electricien-terrain-apprentissage.mp3",
-    "duration": 248,
-    "bytes": 2978496,
+    "duration": 269,
+    "bytes": 3224448,
     "voice": "fr-FR-RemyMultilingualNeural",
-    "hash": "df3cbbd84ed35646",
+    "hash": "92c737249aeeebc5",
     "image": "/blog/reconversion-electricien-terrain-apprentissage.jpg"
   },
   "renovation-complete-tout-demolir-repartir-zero": {
     "src": "/blog/renovation-complete-tout-demolir-repartir-zero.mp3",
-    "duration": 392,
-    "bytes": 4709376,
+    "duration": 413,
+    "bytes": 4955328,
     "voice": "fr-FR-RemyMultilingualNeural",
-    "hash": "37e3012e38f9055b",
+    "hash": "956a2526582d8ce0",
     "image": "/blog/renovation-complete-tout-demolir-repartir-zero.jpg"
   },
   "renover-en-famille-mes-enfants-sur-le-chantier": {
