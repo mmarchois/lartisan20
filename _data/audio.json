@@ -151,6 +151,14 @@
     "hash": "e57b2114c146d587",
     "image": "/blog/mes-outils-d-electricien-l-electroportatif.jpg"
   },
+  "mes-outils-d-electricien-le-velo-cargo": {
+    "src": "/blog/mes-outils-d-electricien-le-velo-cargo.mp3",
+    "duration": 349,
+    "bytes": 4182336,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "hash": "c0d53f4691749ccb",
+    "image": "/blog/mes-outils-d-electricien-le-velo-cargo.jpg"
+  },
   "mes-outils-d-electricien-les-indispensables-sur-un-chantier": {
     "src": "/blog/mes-outils-d-electricien-les-indispensables-sur-un-chantier.mp3",
     "duration": 713,
