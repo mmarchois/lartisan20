@@ -6,7 +6,7 @@ keywords: réalisations électricien, photos chantier électrique, avant après 
 redirect_from:
   - /realisations.html
 crumb: "Réalisations"
-last_modified_at: 2026-10-21
+last_modified_at: 2026-12-18
 ---
 
 <div class="page">
@@ -19,12 +19,38 @@ last_modified_at: 2026-10-21
             <h1 class="page-hero__title">Quelques chantiers <em>récents</em>.</h1>
             <hr class="page-hero__rule" aria-hidden="true">
             <p class="page-hero__lead">
-                Diagnostic, échange, réalisation. Chaque projet traité avec la même rigueur. <strong>Voici neuf exemples</strong>, du Lot à Paris en passant par Aix-les-Bains, l'Orne, Saint-Ouen, Aubervilliers et Bernay.
+                Diagnostic, échange, réalisation. Chaque projet traité avec la même rigueur. <strong>Voici dix exemples</strong>, du Lot à Paris en passant par Aix-les-Bains, l'Orne, Saint-Ouen, Aubervilliers et Bernay.
             </p>
         </div>
     </section>
 
-    <!-- CHANTIER 00 — Appliques de tête de lit encastrées (le plus récent) -->
+    <!-- CHANTIER — Remplacement d'un radiateur électrique (le plus récent) -->
+    <section id="remplacement-radiateur-electrique" class="page-section page-section--alt realisation-chantier">
+        <div class="page-section__inner">
+            <header class="page-section__head reveal">
+                <p class="page-section__num">Chauffage · Radiateur électrique</p>
+                <h2 class="page-section__title">Un radiateur neuf, sur une alimentation saine.</h2>
+            </header>
+
+            <div class="realisation-layout reveal realisation-layout--photo-left">
+                <div class="realisation-photos">
+                    <!-- Photo verticale : object-position cale le cadrage 4/3 sur le radiateur et la prise. -->
+                    <img src="{{ site.baseurl }}/images/prestations/radiateur/radia_elec.webp" alt="Radiateur électrique blanc posé au mur, sans aucun fil apparent, avec en bas à gauche la prise de courant sur laquelle son alimentation est reprise" loading="lazy" class="realisation-photos__main" style="object-position:50% 61%;">
+                </div>
+                <div class="page-prose">
+                    <p>Pose d'un <strong>radiateur électrique</strong> à la place d'un appareil que l'on pensait en panne. En contrôlant la sortie de câble, j'ai trouvé du 230 V, mais avec <strong>la phase sur le fil de neutre et le neutre sur le fil de terre</strong>. Le câblage en amont comportait des erreurs, et je ne voulais pas raccorder un appareil neuf dessus.</p>
+                    <p>J'ai préféré <strong>repartir sur une alimentation saine</strong>, reprise sur le circuit de la prise située juste à gauche du radiateur. Le câble passe <strong>à l'intérieur de la cloison</strong> : le raccordement est propre et rien ne se voit une fois le radiateur en place. Le détail de ce que je propose est sur la page <a href="{{ site.baseurl }}/prestations/pose-radiateur-electrique/">pose de radiateur électrique</a>.</p>
+                    <ul class="realisation-meta">
+                        <li><span class="realisation-meta__label">Pose</span><span>Radiateur électrique</span></li>
+                        <li><span class="realisation-meta__label">Constat</span><span>Sortie de câble mal câblée</span></li>
+                        <li><span class="realisation-meta__label">Spécificité</span><span>Alimentation reprise dans la cloison</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHANTIER 00 — Appliques de tête de lit encastrées -->
     <section id="appliques-tete-de-lit-encastrees" class="page-section page-section--light realisation-chantier">
         <div class="page-section__inner">
             <header class="page-section__head reveal">
@@ -307,15 +333,16 @@ last_modified_at: 2026-10-21
     "mainEntity": {
         "@type": "ItemList",
         "itemListElement": [
-            { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Appliques de tête de lit encastrées – chambre en béton armé", "description": "Création de deux appliques de tête de lit et de leurs interrupteurs, entièrement encastrés dans un mur en béton armé : reprise sur les prises existantes, scie cloche béton armé 68 mm, saignées à la rainureuse, gaines scellées au MAP et quatre passes d'enduit de finition. Appareillage Schneider Odace.", "url": "{{ site.url }}/realisations/#appliques-tete-de-lit-encastrees", "image": "{{ site.url }}/images/blog/applique_haut_gamme/applique_finale.jpeg" } },
-            { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "Électricité du deuxième étage – maison de 1850 dans le Lot", "description": "Rénovation complète de l'électricité d'un étage : appareillages posés et deux boîtes de dérivation d'une trentaine de circuits chacune raccordées, mise sous tension sans défaut grâce au repérage fait dès le passage des câbles.", "url": "{{ site.url }}/realisations/#maison-du-lot-deuxieme-etage", "image": "{{ site.url }}/images/blog/vignes/ete_26/boite_terminee.webp" } },
-            { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Éclairage extérieur connecté – Aix-les-Bains", "description": "Installation d'un éclairage d'allée de 4 luminaires sur circuit dédié 10 A, commandé par va-et-vient (portail et entrée) et piloté au smartphone via un module Shelly 1 Mini Gen4, avec simulation de présence et boîte de dérivation extérieure étanchéifiée au gel.", "url": "{{ site.url }}/realisations/#eclairage-connecte-aix-les-bains", "image": "{{ site.url }}/images/prestations/eclairage_aix/luminaire_allume.jpeg" } },
-            { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "Ventilateur de plafond CREATE – Saint-Ouen-sur-Seine", "description": "Pose d'un ventilateur de plafond CREATE taille L en remplacement d'un luminaire, en pleine canicule : adaptation de la platine au boîtier DCL, raccordement de l'éclairage intégré et mise en service.", "url": "{{ site.url }}/realisations/#ventilateur-create-saint-ouen", "image": "{{ site.url }}/images/prestations/ventilateur2/ventilateur.jpeg" } },
-            { "@type": "ListItem", "position": 5, "item": { "@type": "CreativeWork", "name": "Électrification d'un atelier de poterie – Orne", "description": "Installation électrique complète d'un atelier de poterie avec four : tranchée et câble 10 mm², tableau dédié Schneider Resi 9, circuit spécialisé four 32 A, conforme NF C 15-100.", "url": "{{ site.url }}/realisations/#atelier-poterie-orne", "image": "{{ site.url }}/images/poterie/atelier_final.jpeg" } },
-            { "@type": "ListItem", "position": 6, "item": { "@type": "CreativeWork", "name": "Luminaires extérieurs – Bernay", "description": "Pose de luminaires extérieurs avec création de circuits dédiés et étanchéité IP65.", "url": "{{ site.url }}/realisations/#luminaires-exterieurs-bernay" } },
-            { "@type": "ListItem", "position": 7, "item": { "@type": "CreativeWork", "name": "Ventilateurs de plafond CREATE – Aubervilliers", "description": "Installation et câblage de ventilateurs de plafond CREATE en remplacement de luminaires existants.", "url": "{{ site.url }}/realisations/#ventilateurs-plafond-aubervilliers" } },
-            { "@type": "ListItem", "position": 8, "item": { "@type": "CreativeWork", "name": "Motorisation volet roulant – Paris 18ᵉ", "description": "Transformation d'un volet roulant manuel en volet électrique : remplacement de l'axe, moteur tubulaire, circuit dédié depuis le tableau.", "url": "{{ site.url }}/realisations/#volet-roulant-paris", "image": "{{ site.url }}/images/prestations/vr/img1.jpeg" } },
-            { "@type": "ListItem", "position": 9, "item": { "@type": "CreativeWork", "name": "Rénovation maison 3 étages – Paris 18ᵉ", "description": "Rénovation électrique intégrale sur trois niveaux : nouveau tableau aux normes, refonte complète des circuits, mise en conformité NF C 15-100.", "url": "{{ site.url }}/realisations/#maison-3-etages-paris", "image": "{{ site.url }}/images/prestations/renovation/img1.jpeg" } }
+            { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Remplacement d'un radiateur électrique – alimentation reprise dans la cloison", "description": "Pose d'un radiateur électrique à la place d'un appareil que l'on pensait en panne : sortie de câble mal câblée (phase sur le fil de neutre, neutre sur le fil de terre), alimentation reprise sur le circuit de la prise voisine en passant à l'intérieur de la cloison, sans fil apparent.", "url": "{{ site.url }}/realisations/#remplacement-radiateur-electrique", "image": "{{ site.url }}/images/prestations/radiateur/radia_elec.webp" } },
+            { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "Appliques de tête de lit encastrées – chambre en béton armé", "description": "Création de deux appliques de tête de lit et de leurs interrupteurs, entièrement encastrés dans un mur en béton armé : reprise sur les prises existantes, scie cloche béton armé 68 mm, saignées à la rainureuse, gaines scellées au MAP et quatre passes d'enduit de finition. Appareillage Schneider Odace.", "url": "{{ site.url }}/realisations/#appliques-tete-de-lit-encastrees", "image": "{{ site.url }}/images/blog/applique_haut_gamme/applique_finale.jpeg" } },
+            { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "Électricité du deuxième étage – maison de 1850 dans le Lot", "description": "Rénovation complète de l'électricité d'un étage : appareillages posés et deux boîtes de dérivation d'une trentaine de circuits chacune raccordées, mise sous tension sans défaut grâce au repérage fait dès le passage des câbles.", "url": "{{ site.url }}/realisations/#maison-du-lot-deuxieme-etage", "image": "{{ site.url }}/images/blog/vignes/ete_26/boite_terminee.webp" } },
+            { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "Éclairage extérieur connecté – Aix-les-Bains", "description": "Installation d'un éclairage d'allée de 4 luminaires sur circuit dédié 10 A, commandé par va-et-vient (portail et entrée) et piloté au smartphone via un module Shelly 1 Mini Gen4, avec simulation de présence et boîte de dérivation extérieure étanchéifiée au gel.", "url": "{{ site.url }}/realisations/#eclairage-connecte-aix-les-bains", "image": "{{ site.url }}/images/prestations/eclairage_aix/luminaire_allume.jpeg" } },
+            { "@type": "ListItem", "position": 5, "item": { "@type": "CreativeWork", "name": "Ventilateur de plafond CREATE – Saint-Ouen-sur-Seine", "description": "Pose d'un ventilateur de plafond CREATE taille L en remplacement d'un luminaire, en pleine canicule : adaptation de la platine au boîtier DCL, raccordement de l'éclairage intégré et mise en service.", "url": "{{ site.url }}/realisations/#ventilateur-create-saint-ouen", "image": "{{ site.url }}/images/prestations/ventilateur2/ventilateur.jpeg" } },
+            { "@type": "ListItem", "position": 6, "item": { "@type": "CreativeWork", "name": "Électrification d'un atelier de poterie – Orne", "description": "Installation électrique complète d'un atelier de poterie avec four : tranchée et câble 10 mm², tableau dédié Schneider Resi 9, circuit spécialisé four 32 A, conforme NF C 15-100.", "url": "{{ site.url }}/realisations/#atelier-poterie-orne", "image": "{{ site.url }}/images/poterie/atelier_final.jpeg" } },
+            { "@type": "ListItem", "position": 7, "item": { "@type": "CreativeWork", "name": "Luminaires extérieurs – Bernay", "description": "Pose de luminaires extérieurs avec création de circuits dédiés et étanchéité IP65.", "url": "{{ site.url }}/realisations/#luminaires-exterieurs-bernay" } },
+            { "@type": "ListItem", "position": 8, "item": { "@type": "CreativeWork", "name": "Ventilateurs de plafond CREATE – Aubervilliers", "description": "Installation et câblage de ventilateurs de plafond CREATE en remplacement de luminaires existants.", "url": "{{ site.url }}/realisations/#ventilateurs-plafond-aubervilliers" } },
+            { "@type": "ListItem", "position": 9, "item": { "@type": "CreativeWork", "name": "Motorisation volet roulant – Paris 18ᵉ", "description": "Transformation d'un volet roulant manuel en volet électrique : remplacement de l'axe, moteur tubulaire, circuit dédié depuis le tableau.", "url": "{{ site.url }}/realisations/#volet-roulant-paris", "image": "{{ site.url }}/images/prestations/vr/img1.jpeg" } },
+            { "@type": "ListItem", "position": 10, "item": { "@type": "CreativeWork", "name": "Rénovation maison 3 étages – Paris 18ᵉ", "description": "Rénovation électrique intégrale sur trois niveaux : nouveau tableau aux normes, refonte complète des circuits, mise en conformité NF C 15-100.", "url": "{{ site.url }}/realisations/#maison-3-etages-paris", "image": "{{ site.url }}/images/prestations/renovation/img1.jpeg" } }
         ]
     }
 }

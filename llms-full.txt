@@ -45,6 +45,9 @@ Sur demande uniquement, pas de page dédiée pour le moment, en attendant la qua
 
 ## Réalisations racontées ({{ site.url }}/realisations/)
 
+- Remplacement d'un radiateur électrique que l'on pensait en panne : sortie de câble mal câblée (phase sur le fil de neutre, neutre sur le fil de terre), alimentation reprise sur le circuit de la prise voisine en passant à l'intérieur de la cloison, sans fil apparent.
+- Chambre, deux appliques de tête de lit et leurs interrupteurs encastrés dans un mur en béton armé : reprise sur les prises existantes, scie cloche béton armé de 68 mm, saignées à la rainureuse, gaines scellées au MAP, quatre passes d'enduit de finition, appareillage Schneider Odace.
+- Lot, électricité du deuxième étage d'une maison de 1850 : appareillages posés, deux boîtes de dérivation d'une trentaine de circuits chacune raccordées, mise sous tension sans défaut grâce au repérage fait dès le passage des câbles.
 - Aix-les-Bains, éclairage d'allée connecté : 4 luminaires sur circuit dédié 10 A, va-et-vient portail et entrée, module Shelly 1 Mini Gen4 pour pilotage au smartphone et simulation de présence, boîtes de dérivation extérieures étanchéifiées au gel.
 - Saint-Ouen-sur-Seine, ventilateur de plafond CREATE taille L posé en pleine canicule : dépose du luminaire, adaptation de la platine au boîtier DCL, raccordement de l'éclairage intégré, appairage de la télécommande.
 - Orne, atelier de poterie avec four : tranchée et câble 10 mm² sous gaine TPC, nouveau départ au tableau de la maison (différentiel 63 A, disjoncteur 32 A), tableau dédié Schneider Resi 9 (four 32 A, prises 16 A, éclairage 10 A), R02V sous tubes IRL, conforme NF C 15-100.
