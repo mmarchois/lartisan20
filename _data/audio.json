@@ -153,10 +153,10 @@
   },
   "mes-outils-d-electricien-le-velo-cargo": {
     "src": "/blog/mes-outils-d-electricien-le-velo-cargo.mp3",
-    "duration": 349,
-    "bytes": 4182336,
+    "duration": 405,
+    "bytes": 4860288,
     "voice": "fr-FR-RemyMultilingualNeural",
-    "hash": "c0d53f4691749ccb",
+    "hash": "2fc44c9a02427d20",
     "image": "/blog/mes-outils-d-electricien-le-velo-cargo.jpg"
   },
   "mes-outils-d-electricien-les-indispensables-sur-un-chantier": {

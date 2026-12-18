@@ -16,6 +16,8 @@ Après [le sac à dos](/blog/2026/12/01/mes-outils-d-electricien-ce-qu-il-y-a-da
 
 Mon vélo est un **Bullitt**, de la marque danoise Larry vs Harry. C'est ce qu'on appelle un biporteur : il n'a que deux roues, comme un vélo classique, mais son cadre est allongé et la caisse se trouve à l'avant, entre le guidon et la roue. On garde ainsi son chargement sous les yeux pendant tout le trajet. Il est équipé d'une assistance électrique, bien utile quand la caisse est pleine d'outils. Je l'ai acheté d'occasion en septembre, tout comme la caisse, qui vient d'un ancien coursier. C'est avec ce vélo que je pars désormais de Saint-Ouen pour rejoindre mes chantiers à Paris et en petite couronne.
 
+Pour ces trajets, l'autonomie est un sujet important. J'ai deux batteries et chacune me donne environ 40 km, ce qui fait 80 km au total. Bien sûr, plus on est chargé, moins on a d'autonomie. Cela reste suffisant pour une journée de travail et, si besoin, je peux recharger chez un client.
+
 ## Pourquoi un vélo : ni bouchon ni place à chercher
 
 C'est sans doute ce qui surprend le plus : je rejoins mes chantiers à vélo et non en fourgon. Il y a quelques jours, je suis allé installer un radiateur électrique chez un client. Il était étonné quand je lui ai dit que j'étais venu en vélo cargo, mais il comprenait totalement la démarche. Quand je suis reparti, il m'a même suivi du regard depuis sa fenêtre.
@@ -24,11 +26,15 @@ J'ai deux raisons de me déplacer ainsi. La première, je l'ai déjà racontée 
 
 **La seconde raison est beaucoup plus terre à terre : en ville, le vélo passe là où les fourgons restent coincés.** Je n'ai pas de bouchons à subir et j'arrive à l'heure annoncée, même aux heures de pointe. Une fois sur place, je n'ai pas non plus à tourner dans le quartier pour me garer. Un simple arceau suffit et je peux décharger.
 
+Il y a aussi la question du prix. Se garer dans Paris coûte de plus en plus cher et le Conseil de Paris a voté en décembre [une nouvelle hausse pour les visiteurs](https://www.boursorama.com/actualite-economique/actualites/paris-les-tarifs-de-stationnement-en-surface-vont-exploser-pour-les-visiteurs-4159074f8bcd7249b69abf3874819b54), qui s'appliquera à partir d'avril 2027. Les médias en ont beaucoup parlé : dans les arrondissements du centre, quatre heures de stationnement coûteront [100 euros, contre 39 aujourd'hui](https://www.franceinfo.fr/economie/transports/cent-euros-pour-quatre-heures-c-est-enorme-le-conseil-de-paris-vote-de-nouveaux-tarifs-de-stationnement-pour-les-visiteurs-ce-vendredi_8334744.html). Pour un SUV, la note pourra même monter à 225 euros.
+
+Les professionnels gardent pour l'instant [leur propre tarif, qui ne change pas en 2027](https://www.franceinfo.fr/economie/automobile/la-mairie-de-paris-va-augmenter-de-deux-euros-le-prix-du-stationnement-dans-ses-rues-pour-les-non-residents-en-avril-2027_8303736.html). À ce rythme, il deviendra pourtant difficile pour les artisans de venir travailler dans Paris. De mon côté, j'ai vraiment bien fait de passer au vélo cargo. C'est aussi, je trouve, ce qui me différencie de mes concurrents.
+
 {% include photo.html src="/images/blog/outils/cargo/cargo_charge_toit.webp" alt="Vélo cargo Bullitt attaché à un arceau sur un emplacement vélo, une mallette de bornes de connexion et un coffret DeWalt posés sur le couvercle de la caisse" caption="Garé sur un emplacement vélo. Sur le couvercle, la mallette de bornes de connexion et un coffret DeWalt." %}
 
 ## La caisse : tout est une question de rangement
 
-La caisse mesure un peu plus de 80 cm de long pour près de 60 cm de haut et elle se ferme par un couvercle. Cela peut sembler peu pour tout ce que je vous ai présenté depuis le début du mois. Le plus important, c'est donc que tout soit bien rangé et que la place soit optimisée. Je n'emporte pas non plus le contenu des trois épisodes à chaque trajet : je prépare mon chargement en fonction du chantier.
+La caisse mesure un peu plus de 80 cm de long pour près de 60 cm de haut et elle se ferme par un couvercle. Cela peut sembler peu pour tout ce que je vous ai présenté depuis le début du mois. Le plus important, c'est donc que tout soit bien rangé et que la place soit optimisée. Je ne prends pas non plus tout ce matériel à chaque trajet : je prépare mon chargement en fonction du chantier.
 
 Chaque chose a sa place et rien ne voyage en vrac. Mes outils à main sont dans [le sac à dos](/blog/2026/12/01/mes-outils-d-electricien-ce-qu-il-y-a-dans-mon-sac/) du premier épisode. Un coffret DeWalt réunit ma perceuse, ma visseuse, mes forets, mes embouts de vissage et mes scies cloches, qui servent à découper des trous ronds pour les prises ou les spots. Les [bornes de connexion](/blog/2026/12/08/mes-outils-d-electricien-les-indispensables-sur-un-chantier/) du deuxième épisode ont leur propre mallette, où elles sont triées par modèle. Avec ces trois éléments, j'ai déjà de quoi percer, visser et faire mes raccordements. Il reste même de la place pour ce que le chantier demande en plus.
 
