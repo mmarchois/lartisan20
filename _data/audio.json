@@ -231,6 +231,22 @@
     "hash": "b19cb3362e6e3a15",
     "image": "/blog/un-ete-maison-du-lot-cloisonner-deuxieme-etage-demolir-premier.jpg"
   },
+  "un-interrupteur-sans-fil-pour-eviter-les-saignees": {
+    "src": "/blog/un-interrupteur-sans-fil-pour-eviter-les-saignees.mp3",
+    "duration": 670,
+    "bytes": 8034048,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "hash": "4e628148be49446e",
+    "image": "/blog/un-interrupteur-sans-fil-pour-eviter-les-saignees.jpg"
+  },
+  "un-interrupteur-sans-fil-pour-piloter-un-eclairage": {
+    "src": "/blog/un-interrupteur-sans-fil-pour-piloter-un-eclairage.mp3",
+    "duration": 666,
+    "bytes": 7989696,
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "hash": "152de3f62dda4b52",
+    "image": "/blog/un-interrupteur-sans-fil-pour-piloter-un-eclairage.jpg"
+  },
   "une-semaine-d-electricite-du-reperage-au-depannage": {
     "src": "/blog/une-semaine-d-electricite-du-reperage-au-depannage.mp3",
     "duration": 607,
